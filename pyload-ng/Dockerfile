@@ -35,7 +35,7 @@ RUN \
     \
     && apk add --no-cache \
         7zip=26.01-r0 \
-        sqlite=3.53.4-r0 \
+        sqlite=3.54.1-r0 \
         ffmpeg=8.1.4-r0 \
         tesseract-ocr=5.5.2-r0 \
         libjpeg-turbo=3.1.3-r0 \
