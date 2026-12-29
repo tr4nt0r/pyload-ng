@@ -21,6 +21,6 @@ jobs:
       pull-requests: write
     steps:
       # Drafts your next Release notes as Pull Requests are merged into "main"
-      - uses: release-drafter/release-drafter@6a93d829887aa2e0748befe2e808c66c0ec6e4c7 # v6
+      - uses: release-drafter/release-drafter@a8c0645c9a394340fc4c35b945a4c5d227fd82da # v8
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
